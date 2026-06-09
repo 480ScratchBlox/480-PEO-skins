@@ -1,0 +1,93 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "ellie idle"
+		},
+		{
+			"offsets": [
+				44,
+				-2
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "ellie left"
+		},
+		{
+			"offsets": [
+				232,
+				-14
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "ellie right"
+		},
+		{
+			"offsets": [
+				2,
+				128
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "ellie up"
+		},
+		{
+			"offsets": [
+				176,
+				-121
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "ellie down"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				30,
+				29
+			],
+			"anim": "hey",
+			"fps": 24,
+			"name": "ellie yeah",
+			"indices": []
+		}
+	],
+	"vocals_file": null,
+	"results_character": null,
+	"no_antialiasing": false,
+	"image": "characters/ellie",
+	"position": [
+		30,
+		-20
+	],
+	"speaker": null,
+	"healthicon": "ellie",
+	"flip_x": false,
+	"healthbar_colors": [
+		228,
+		13,
+		56
+	],
+	"camera_position": [
+		-50,
+		10
+	],
+	"sing_duration": 7,
+	"dead_character": null,
+	"scale": 1
+}

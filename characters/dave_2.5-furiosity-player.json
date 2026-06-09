@@ -1,0 +1,82 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				6,
+				-92
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "IDLE0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				60,
+				-100
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "LEFT0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				2,
+				-99
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "DOWN0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-19,
+				-96
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "UP0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				39,
+				-75
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "RIGHT0",
+			"indices": []
+		}
+	],
+	"vocals_file": null,
+	"results_character": null,
+	"no_antialiasing": false,
+	"image": "characters/Dave_Furiosity25",
+	"position": [
+		-40,
+		-20
+	],
+	"speaker": null,
+	"healthicon": "dave-furiosity",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		162,
+		195
+	],
+	"camera_position": [
+		-170,
+		120
+	],
+	"sing_duration": 6.1,
+	"dead_character": null,
+	"scale": 1
+}

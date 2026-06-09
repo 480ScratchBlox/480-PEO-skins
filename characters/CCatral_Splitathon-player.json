@@ -1,0 +1,104 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "Idle00"
+		},
+		{
+			"offsets": [
+				-169,
+				-14
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Left00"
+		},
+		{
+			"offsets": [
+				-61,
+				-94
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Down00"
+		},
+		{
+			"offsets": [
+				-86,
+				23
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Up00"
+		},
+		{
+			"offsets": [
+				45,
+				-9
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Right00"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				29,
+				1
+			],
+			"anim": "corn",
+			"fps": 24,
+			"name": "splitathon corn0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-168,
+				-8
+			],
+			"anim": "confused",
+			"fps": 24,
+			"name": "splitathon confused00",
+			"indices": []
+		}
+	],
+	"vocals_file": "dad",
+	"results_character": null,
+	"no_antialiasing": false,
+	"image": "characters/SplitathonCCatral2011",
+	"position": [
+		50,
+		340
+	],
+	"speaker": null,
+	"healthicon": "ccatral2011",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		0,
+		0
+	],
+	"camera_position": [
+		50,
+		-60
+	],
+	"sing_duration": 6.1,
+	"dead_character": null,
+	"scale": 1.6
+}

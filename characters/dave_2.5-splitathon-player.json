@@ -1,0 +1,82 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				36,
+				-182
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "SplitIdle0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				17,
+				-174
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "SplitLeft0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				57,
+				-203
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "SplitDown0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				57,
+				-162
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "SplitUp0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				87,
+				-195
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "SplitRight0",
+			"indices": []
+		}
+	],
+	"vocals_file": null,
+	"results_character": null,
+	"no_antialiasing": false,
+	"image": "characters/Splitathon_Dave25",
+	"position": [
+		20,
+		0
+	],
+	"speaker": null,
+	"healthicon": "dave",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		102,
+		255
+	],
+	"camera_position": [
+		-40,
+		230
+	],
+	"sing_duration": 6.1,
+	"dead_character": null,
+	"scale": 1
+}

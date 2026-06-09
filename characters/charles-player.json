@@ -1,0 +1,93 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "charles idle"
+		},
+		{
+			"offsets": [
+				20,
+				34
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "charles left"
+		},
+		{
+			"offsets": [
+				235,
+				-8
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "charles right"
+		},
+		{
+			"offsets": [
+				30,
+				157
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "charles up"
+		},
+		{
+			"offsets": [
+				112,
+				-116
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "charles down"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				26,
+				30
+			],
+			"anim": "hey",
+			"fps": 24,
+			"name": "charles yeah",
+			"indices": []
+		}
+	],
+	"vocals_file": null,
+	"results_character": null,
+	"no_antialiasing": false,
+	"image": "characters/charles",
+	"position": [
+		50,
+		-50
+	],
+	"speaker": null,
+	"healthicon": "charles",
+	"flip_x": false,
+	"healthbar_colors": [
+		230,
+		64,
+		67
+	],
+	"camera_position": [
+		-150,
+		100
+	],
+	"sing_duration": 4,
+	"dead_character": null,
+	"scale": 1
+}

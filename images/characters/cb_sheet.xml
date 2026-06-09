@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="cb_sheet.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="down0000" x="352" y="682" width="335" height="245" frameX="-52" frameY="-155" frameWidth="448" frameHeight="448"/>
+	<SubTexture name="down0001" x="687" y="682" width="330" height="236" frameX="-55" frameY="-164" frameWidth="448" frameHeight="448"/>
+	<SubTexture name="down0002" x="977" y="962" width="326" height="234" frameX="-56" frameY="-166" frameWidth="448" frameHeight="448"/>
+	<SubTexture name="idle0000" x="713" y="284" width="348" height="283" frameX="-58" frameY="-117" frameWidth="448" frameHeight="448"/>
+	<SubTexture name="idle0001" x="1064" y="0" width="343" height="283" frameX="-58" frameY="-117" frameWidth="448" frameHeight="448"/>
+	<SubTexture name="idle0002" x="1064" y="283" width="340" height="285" frameX="-58" frameY="-115" frameWidth="448" frameHeight="448"/>
+	<SubTexture name="idle0003" x="650" y="962" width="327" height="291" frameX="-58" frameY="-109" frameWidth="448" frameHeight="448"/>
+	<SubTexture name="idle0004" x="323" y="962" width="327" height="292" frameX="-58" frameY="-108" frameWidth="448" frameHeight="448"/>
+	<SubTexture name="left0000" x="1064" y="568" width="323" height="298" frameX="-17" frameY="-101" frameWidth="448" frameHeight="448"/>
+	<SubTexture name="left0001" x="1407" y="0" width="321" height="298" frameX="-25" frameY="-101" frameWidth="448" frameHeight="448"/>
+	<SubTexture name="left0002" x="0" y="962" width="323" height="297" frameX="-27" frameY="-102" frameWidth="448" frameHeight="448"/>
+	<SubTexture name="right0000" x="0" y="682" width="352" height="280" frameX="-95" frameY="-119" frameWidth="448" frameHeight="448"/>
+	<SubTexture name="right0001" x="713" y="0" width="351" height="284" frameX="-94" frameY="-115" frameWidth="448" frameHeight="448"/>
+	<SubTexture name="right0002" x="358" y="345" width="352" height="285" frameX="-92" frameY="-114" frameWidth="448" frameHeight="448"/>
+	<SubTexture name="up0000" x="0" y="345" width="358" height="337" frameX="-55" frameY="-63" frameWidth="448" frameHeight="448"/>
+	<SubTexture name="up0001" x="356" y="0" width="357" height="342" frameX="-53" frameY="-58" frameWidth="448" frameHeight="448"/>
+	<SubTexture name="up0002" x="0" y="0" width="356" height="345" frameX="-53" frameY="-55" frameWidth="448" frameHeight="448"/>
+</TextureAtlas>
